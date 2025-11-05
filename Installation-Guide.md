@@ -15,29 +15,34 @@ Step 3: Choose Installation Location
 The installer will prompt you to select a destination folder.
 Either accept the default location or click Browse to choose a different folder.
 Click Next to continue.
+
 <img width="573" height="525" alt="image" src="https://github.com/user-attachments/assets/2fd6bbdd-6b67-4c59-ac7a-4ea3cbd32aee" />
 
 Step 4: Select Program Shortcut
 The installer may ask for a name for the program shortcut.
 Keep the default name or enter a custom name.
 Click Next to continue.
+
 <img width="575" height="526" alt="image" src="https://github.com/user-attachments/assets/4825638c-380e-49e7-830d-5fa8b091c42b" />
 
 Step 5: Install DashCAN
 Review the installation settings.
 Click Install to start the installation process.
 The installer will copy all necessary files and configure the application.
+
 <img width="577" height="528" alt="image" src="https://github.com/user-attachments/assets/0512c2bb-1e52-4f24-a5c1-2b0973ec76c3" />
 
 Step 6: Finish Installation
 Once installation is complete, the installer will display a Finish button.
 Click Finish to exit the installer.
 DashCAN is now ready to use. You can launch it from the Start Menu or the desktop shortcut.
+
 <img width="576" height="527" alt="image" src="https://github.com/user-attachments/assets/698035c0-d6e1-4c03-9da4-f9f7758d055b" />
 
 Step 7: Launch DashCAN
 Open DashCAN from your Start Menu or desktop shortcut.
 On first launch, you may be prompted to select a workspace folder for storing your DBC files, logs, and configurations.
+
 <img width="683" height="515" alt="image" src="https://github.com/user-attachments/assets/09843ce2-5b29-4cab-a1f7-9ae87c179905" />
 
 💡 Tips:
