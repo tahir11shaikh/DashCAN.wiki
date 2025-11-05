@@ -23,8 +23,7 @@ Once the workspace is set, the Launch button becomes active.
 Click Launch to start the DashCAN application.
 The application will create necessary configuration files in the workspace.
 
-<img width="684" height="515" alt="Screenshot 2025-11-06 004556" src="https://github.com/user-attachments/assets/c0ae91f4-5efd-4c3f-bf69-8f300ca59234" />
-
+<img width="686" height="520" alt="image" src="https://github.com/user-attachments/assets/67463cef-cce0-4140-9a56-17cdaad65ef5" />
 
 Step 5: Subsequent Launches
 On subsequent launches, DashCAN will remember your user information and workspace path.
