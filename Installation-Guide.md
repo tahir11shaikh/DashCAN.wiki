@@ -43,7 +43,7 @@ Step 7: Launch DashCAN
 Open DashCAN from your Start Menu or desktop shortcut.
 On first launch, you may be prompted to select a workspace folder for storing your DBC files, logs, and configurations.
 
-<img width="683" height="515" alt="image" src="https://github.com/user-attachments/assets/09843ce2-5b29-4cab-a1f7-9ae87c179905" />
+<img width="686" height="520" alt="image" src="https://github.com/user-attachments/assets/d6aad9bd-08e6-4215-9cbf-a3972f234101" />
 
 💡 Tips:
 Make sure your PC has the PCAN-USB driver installed if you plan to connect to PEAK hardware.
