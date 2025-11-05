@@ -29,4 +29,4 @@ Step 5: Subsequent Launches
 On subsequent launches, DashCAN will remember your user information and workspace path.
 You will be able to directly click Launch without entering details again.
 
-<img width="1837" height="978" alt="image" src="https://github.com/user-attachments/assets/400876fc-bf0a-47b3-b232-98e1709e2149" />
+<img width="1833" height="973" alt="image" src="https://github.com/user-attachments/assets/8eec564f-9dd2-48b9-a0b4-2a369bb53f08" />
