@@ -3,7 +3,7 @@ Installation Guide — Windows
 Follow these steps to install DashCAN on a Windows system:
 
 Step 1: Download the Installer
-Go to the [DashCAN Releases page](https://github.com/tahir11shaikh/DashCAN/releases/download/v1.0.0/DashCAN-Setup-v1.0.0.exe).
+Go to the [DashCAN Releases page](https://github.com/tahir11shaikh/DashCAN/releases/tag/V1.0.0).
 Download the latest Windows installer (DashCAN-Setup-v1.0.0.exe).
 
 Step 2: Run the Installer
